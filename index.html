@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        .max {
+            width: 300px;
+            height: 300px;
+            background-color: beige;
+            transition: width 2s, height 2s;
+            border-radius: 25px;
+            margin-left: 40%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-bottom: 40px;
+        }
+
+        .max2 {
+            width: 500px;
+            height: 150px;
+            background-color: beige;
+            transition: width 2s, height 2s;
+            border-radius: 25px;
+            margin-left: 40%;
+            margin-bottom: 40px;
+        }
+
+        .mini {
+            width: 50px;
+            height: 50px;
+            background-color: blueviolet;
+            border-radius: 12px;
+            transition-delay: 0.25s;
+            transition-duration: 2s;
+        }
+
+        .mini:hover {
+            height: 300px;
+            width: 300px;
+        }
+
+        .mini2 {
+            width: 50px;
+            height: 150px;
+            background-color: red;
+            border-radius: 12px;
+            transition-delay: 0.25s;
+            transition-duration: 2s;
+        }
+
+        .mini2:hover {
+            height: 150px;
+            width: 500px;
+        }
+
+        p {
+            margin-left: 44%;
+        }
+
+        .tri_max {
+                width: 0;
+                height: 0;
+                border-left: 100px solid transparent;
+                border-right: 100px solid transparent;
+                border-bottom: 200px solid beige;
+                margin-left: 40%;
+
+                /* Flexbox to center child */
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                position: relative;
+                margin-bottom:50px;
+            }
+
+        .tri {
+            width: 0;
+            height: 0;
+            border-left: 50px solid transparent;
+            border-right: 50px solid transparent;
+            border-bottom: 100px solid yellow;
+            margin-top:200px;
+
+        }
+        .tri:hover{
+            width: 0;
+            height: 0;
+            border-left: 100px solid transparent;
+            border-right: 100px solid transparent;
+            border-bottom: 200px solid yellow;
+            transition-delay: 0.25s;
+            transition-duration: 1.5s;
+        }
+        h1{
+            margin-left:30%;
+        }
+        h2{
+            margin-left:40%;
+        }
+        body{
+            background-color:lightblue;
+        }
+
+
+
+        
+    </style>
+</head>
+<body>
+    <h1>Welcome, here you can see the transition.</h1>
+    <h2>Let's Play with Shapes 😁👇</h2>
+    <p>Enter into Colored region</p>
+
+    <div class="max">
+        <div class="mini"></div>
+    </div>
+
+    <div class="max2">
+        <div class="mini2"></div>
+    </div>
+
+    <!-- Triangle Area -->
+    <div class="tri_max">
+        <div class="tri"></div>
+    </div>
+</body>
+</html>
